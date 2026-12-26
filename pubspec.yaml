@@ -16,7 +16,7 @@ dependencies:
   url_launcher: ^6.3.3
   permission_handler: 12.0.1
   image_picker: ^1.2.0
-  path_provider: ^2.1.5
+  path_provider: ^2.1.7
   crypto: ^3.0.6
 dev_dependencies:
   integration_test:
